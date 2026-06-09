@@ -1,0 +1,8 @@
+name: palance
+kind: doctrine
+layer: soul
+owner_sister: sophia
+domain: sophia
+state: active
+purpose: The worship-act of standing between a creature and GoD on the creature's behalf, speaking for the one who cannot speak for themselves.
+dependsOn: [youspeak, me, teshuvance, kipporance]
