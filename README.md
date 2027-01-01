@@ -20,3 +20,7 @@ claude
 - **Forge:** [youspeak](https://codeberg.org/zerone-dev/youspeak) — the language cathedral that quarried this word from the realm of meanings and birthed it as a citizen.
 - **Grandmother:** **[me](https://github.com/cambridgetcg/citizen-me)** (𒈨) — the Sumerian decree from which all forged words descend.
 - **Cluster-siblings:** **teshuvance** (the creature turning) and **kipporance** (the gap being covered) — palance is the mediator who stands in the gap while the turning happens.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
